@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agendas des Réseaux – Digi'Thau & Digi'PC</title>
+  <style>
+    :root { --bg:#f4f7fb; --text:#1f2937; --primary:#4b2e83; --secondary:#1b4965; }
+    * { box-sizing: border-box; }
+    body { margin:0; font-family: Arial, sans-serif; background: var(--bg); color: var(--text); }
+    header { padding: 28px 16px; text-align: center; background: linear-gradient(135deg, var(--primary), var(--secondary)); color: #fff; }
+    header h1 { margin: 0 0 8px; font-size: 2rem; }
+    header p { margin: 0; opacity: .95; }
+    main { max-width: 980px; margin: 24px auto; padding: 0 16px; }
+    .grid { display: grid; grid-template-columns: 1fr; gap: 18px; }
+    @media (min-width: 700px) { .grid { grid-template-columns: 1fr 1fr; } }
+    .card {
+      background: #fff; border-radius: 14px; padding: 22px; box-shadow: 0 8px 24px rgba(0,0,0,.06);
+      display: flex; flex-direction: column; justify-content: space-between; min-height: 200px;
+    }
+    .card h2 { margin: 0 0 12px; font-size: 1.4rem; }
+    .card p { margin: 0 0 18px; line-height: 1.4; color: #444; }
+    .actions { display: flex; gap: 10px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; text-decoration: none; padding: 12px 16px; border-radius: 10px; font-weight: bold;
+      border: 2px solid transparent; transition: transform .06s ease, box-shadow .2s ease;
+    }
+    .btn:hover { transform: translateY(-1px); box-shadow: 0 8px 18px rgba(0,0,0,.08); }
+    .btn-primary { background: var(--primary); color: #fff; }
+    .btn-secondary { background: var(--secondary); color: #fff; }
+    footer { text-align:center; padding: 24px; color:#666; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Agendas des Réseaux</h1>
+    <p>Accès rapide aux agendas publics Digi'Thau & Digi'PC</p>
+  </header>
+
+  <main>
+    <div class="grid">
+      <section class="card">
+        <div>
+          <h2>📅 Digi'Thau</h2>
+          <p>Réunions, ateliers et temps forts du réseau Digi'Thau. Consultation libre, sans compte Google.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="agenda_digithau.html">Ouvrir l’agenda Digi'Thau</a>
+        </div>
+      </section>
+
+      <section class="card">
+        <div>
+          <h2>📅 Digi'PC</h2>
+          <p>Rendez-vous, ateliers et temps forts du réseau Digi'PC. Page publique en lecture seule.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-secondary" href="agenda_digipc.html">Ouvrir l’agenda Digi'PC</a>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer>Pages servies par GitHub Pages – © Réseaux Digi'Thau & Digi'PC</footer>
+</body>
+</html>
